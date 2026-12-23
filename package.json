@@ -1,0 +1,48 @@
+{
+  "name": "signalk-sailplan",
+  "version": "0.1.0",
+  "description": "Record your passages in Sailplan with your boat's own GPS and instruments (beta).",
+  "main": "index.js",
+  "license": "MIT",
+  "author": "Łukasz Olek (https://sailplan.net)",
+  "homepage": "https://sailplan.net/en/integrations/signalk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lukaszolek/signalk-sailplan.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lukaszolek/signalk-sailplan/issues"
+  },
+  "keywords": [
+    "signalk-node-server-plugin",
+    "signalk-category-cloud",
+    "signalk",
+    "sailplan",
+    "logbook",
+    "sailing"
+  ],
+  "signalk": {
+    "displayName": "Sailplan Connect",
+    "appIcon": "./assets/icon.png",
+    "screenshots": [
+      "./assets/screenshot-navigation.png",
+      "./assets/screenshot-logbook.png",
+      "./assets/screenshot-connect.png"
+    ]
+  },
+  "files": [
+    "index.js",
+    "src/",
+    "assets/",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "simulate": "node dev/simulate.js"
+  }
+}
