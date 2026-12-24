@@ -20,4 +20,5 @@ jobs:
           registry-url: https://registry.npmjs.org
       - run: test "v$(node -p "require('./package.json').version")" = "$GITHUB_REF_NAME"
       - run: npm test
-      - run: npm publish
+      # Lets a tag be added to a version that was published by hand.
+      - run: npm view "signalk-sailplan@${GITHUB_REF_NAME#v}" version | grep -q . || npm publish
