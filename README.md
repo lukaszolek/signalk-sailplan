@@ -13,9 +13,10 @@ passage. It is not a navigation or safety system.
 
 - Signal K Server with Node 18 or newer, on any computer that runs it.
 - Internet on the boat at least now and then. Readings wait on the computer until there is a connection.
-- A free [Sailplan](https://sailplan.net) account with the Signal K beta turned on: open
-  [sailplan.net/en/integrations/signalk](https://sailplan.net/en/integrations/signalk) and follow the
-  steps there.
+- A free [Sailplan](https://sailplan.net) account and the
+  [Sailplan beta for iPhone and iPad](https://testflight.apple.com/join/sxU5DbYt), which records the
+  passage and shows the instruments. More in the
+  [setup guide](https://sailplan.net/en/integrations/signalk).
 
 ## What it does
 
@@ -44,8 +45,8 @@ your live position with others is off unless you turn it on in Sailplan.
 
 ## Pairing
 
-1. In Signal K, open the **App Store**, install **Sailplan Connect** and restart the server. Then
-   enable it in Server → Plugin Config.
+1. In Signal K, open the **App Store**, install `signalk-sailplan` (Sailplan Connect) and restart
+   the server. Then enable it in Server → Plugin Config.
 2. The plugin status shows a code, such as `Enter code ABCD-2345 in Sailplan: Connect → Signal K`.
 3. In Sailplan, open **Connect → Signal K** and enter the code. A code is valid for 10 minutes; a
    new one appears automatically. After an hour the plugin stops asking: restart it to try again.
